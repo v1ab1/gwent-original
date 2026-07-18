@@ -11,7 +11,6 @@ postgres:
   max_open_conns: 100
   conn_max_lifetime: 0s
   conn_max_idle_time: 0s
-  conn_max_idle_time: 0s
 http_server:
   address: "localhost:8082"
   timeout: 4s
